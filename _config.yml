@@ -10,7 +10,7 @@
 # site domain, full URL to the production location of your collection
 url: https://cdil.lib.uidaho.edu
 # path to location on the domain if necessary e.g. /digital/hjccc
-baseurl: /curj
+baseurl: /brink
 # location of code, the full url to your github repository
 source-code: https://github.com/uidaholib/documents-digital-collections-template
 
@@ -28,14 +28,14 @@ central-search:
 # SITE SETTINGS
 #
 # title of site appears in banner
-title: The Cook Undergraduate Research Journal
+title: Brink.
 # tagline, a short phrase that will appear throughout the site in the top banner
-tagline: Journal of Political Affairs at the University of Idaho
+tagline: 
 # description appears in meta tags and other locations
 # this description might appear in search result lists, keep around 160 characters max
-description: "The premier undergraduate journal of political and social sciences at the University of Idaho."
+description: "Brink is an annual magazine produced by graduating students in the University of Idaho's English department. The magazine is a celebration of the English major and a beacon for all students hosted by it."
 # keywords, a short list of subjects describing the collection, separated by semicolon, to appear in rich markup
-keywords: political science; University of Idaho; undergraduate scholarship
+keywords: English; University of Idaho; undergraduate scholarship
 # creator of the digital collection, to appear in meta tags; we typically use our GitHub usernames but feel free to just use your name
 author: CollectionBuilder
 
@@ -44,7 +44,7 @@ author: CollectionBuilder
 #
 # Set the metadata for your collection (the name of the CSV file in your _data directory that describes the objects in your collection) 
 # Use the filename of your CSV **without** the ".csv" extension! E.g. _data/demo-metadata.csv --> "demo-metadata"
-metadata: curj 
+metadata: brink
 # page generation settings [optional!]
 # [optional: only used if you need to tweak CB defaults or generate from more than one data file]
 # page_gen:
@@ -60,10 +60,10 @@ metadata: curj
 #   Enter information for your organization (replacing the CDIL links and name below) if you'd like to brand your site with a logo
 #   To remove the branding, comment out these values, or delete them. 
 #
-organization-name: "University of Idaho Department of Politics and Philosophy"
-organization-link: https://www.uidaho.edu/letters-arts-social-sciences/academics/politics-philosophy
-organization-logo-banner: https://objects.lib.uidaho.edu/curj/UI_Dept_Poly_and_Philo_horizontal_4c.png
-organization-logo-nav: https://objects.lib.uidaho.edu/curj/UI_Dept_Poly_and_Philo_horizontal_4c_W.png
+organization-name: "University of Idaho Department of English"
+organization-link: https://www.uidaho.edu/letters-arts-social-sciences/academics/english
+organization-logo-banner: https://objects.lib.uidaho.edu/brink/UI_Dept_English_full_color_horizontal_RGB.png
+organization-logo-nav: https://objects.lib.uidaho.edu/brink/UI_Dept_English_gold_and_white_horizontal_RGB.png
 
 ##########
 # ROBOTS EXCLUDE

@@ -1,0 +1,50 @@
+---
+layout: page
+title: Home
+permalink: /
+banner-featured-image: true
+---
+
+{%- assign items = site.data[site.metadata] | where_exp: 'item','item.objectid' -%}
+<div class="row">
+
+  <div class="col-md-8">
+
+    <div class="card mb-3">
+      <div class="card-body">
+        <h2 class="card-title h5">Description</h2>
+        <p class="card-text">Brink is an annual magazine produced by graduating students in the University of Idaho's English department. The magazine is a celebration of the English major and a beacon for all students hosted by it.</p>
+        <p class="card-text mb-4"><a class="btn btn-{{ include.btn-color | default: 'primary' }}" href="{{ '/about.html' | relative_url }}" >Learn More &raquo;</a></p>
+      
+        <div class="row">
+          <div class="col-md-4">
+            {% include index/time.html %}
+          </div>
+          <div class="col-md-4">
+            {% include index/content.html %}
+          </div>
+          <div class="col-md-4 p-4">
+            <a href="https://www.uidaho.edu/letters-arts-social-sciences/academics/english">
+              <img class="w-100" src="https://objects.lib.uidaho.edu/brink/UI_Dept_English_full_color_horizontal_RGB.png" alt="University of Idaho Department of English">
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+    
+  </div>
+
+  <div class="col-md-4">
+
+    <div class="card">
+      <div class="card-body">
+        <h2 class="card-title">Current Issue</h2>
+        {% assign current = site.data.brink | first %}
+        {% include feature/image.html objectid=current.objectid caption=false %}
+      </div>
+    </div>
+
+  </div>
+
+</div>

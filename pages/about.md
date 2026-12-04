@@ -20,9 +20,9 @@ padding: 6em
 
 ## About Fugue
 
-[Fugue Literary Journal](https://fuguejournal.com/) is a "publication of poetry, fiction, essays, hybrid work, and visual art from established and emerging writers and artists".
-Established in 1990, Fugue is managed and edited entirely by University of Idaho students, based in the [M.F.A. Creative Writing program](https://www.uidaho.edu/academics/degree-finder/creative-writing-mfa).
+Established in 1990 at the University of Idaho, Fugue publishes poetry, fiction, essays, flash, hybrid work, and visual art from established and emerging writers and artists across the world. Fugue is managed and edited entirely by University of Idaho graduate students, with help from graduate and undergraduate readers. Fugue publishes accepted pieces online throughout the year, as well as one print issue in the spring. Additionally, Fugue holds an annual contest in both prose and poetry, inviting two nationally recognized writers to judge submissions.
 
-This digital collection provides access to the complete archive of past issues. 
+Fugue’s current issues are published on the journal’s website, [Fugue Literary Journal](https://fuguejournal.com/). This digital collection complements the website by giving access to the journal’s complete archive of past issues, which are preserved by the University of Library so they stay available to readers and researchers.
+
 
 {% include feature/image.html objectid="fugue-2010-n38" %}

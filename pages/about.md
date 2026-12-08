@@ -1,6 +1,6 @@
 ---
 title: About
-layout: page-narrow
+layout: about
 permalink: /about.html
 # include CollectionBuilder info at bottom
 credits: true
@@ -24,5 +24,4 @@ Established in 1990 at the University of Idaho, Fugue publishes poetry, fiction,
 
 Fugue’s current issues are published on the journal’s website, [Fugue Literary Journal](https://fuguejournal.com/). This digital collection complements the website by giving access to the journal’s complete archive of past issues, which are preserved by the University of Library so they stay available to readers and researchers.
 
-
-{% include feature/image.html objectid="fugue-2010-n38" %}
+{% include feature/image.html objectid="fugue-1990-n1;fugue-2000-n20;fugue-2010-n38;fugue-2020-n59" %}
